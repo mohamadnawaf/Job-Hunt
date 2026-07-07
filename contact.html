@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact Us</title>
+    <script>
+        function showDetailsSubmittedMessage(){
+            alert("Details Submitted Successfully!");
+        }
+    </script>
+    <link rel="stylesheet" href="CSS/style.css">
+
+
+</head>
+<body>
+
+<header class="header">
+
+    <section class="flex">
+
+        <div id="menu-btn" class="fas fa-bars-staggered"></div>
+
+        <a href="home.html" class="logo"><i class="fas fa-briefcase"></i>
+        JobHunt. </a>
+
+        <nav class="navbar">
+            <a href="home.html">home</a>
+            <a href="about.html">about us</a>
+            <a href="jobs.html">all jobs</a>
+            <a href="contact.html">contact us</a>
+            <a href="login.html">account</a>
+
+        </nav>
+        
+        <a href="#" class="btn" style="margin-top: 0;">post job</a>
+
+    </section>
+
+</header>
+
+<div class="section-title">contact us</div>
+
+<section class="contact">
+    <div class="box-container">
+
+         <div class="box">
+            <i class="fas fa-phone"></i>
+            <a href="tel to:+94768888888">+94-766885522</a>
+            <a href="tel to:+94768888888">+94-762288666</a>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:ravikumar@gmail.com">mhdnawaf@gmail.com</a>
+            <a href="mailto:zainmohamed@gmail.com">nethmaabesingha@gmail.com</a>
+
+        </div>
+        <div class="box">
+            <i class="fas fa-map-marker-alt"></i>
+            <a href="#">Falt No. 1, a-1 Building  , New Town, Rathnapura, Sri lanka</a>
+        </div>
+
+       
+    </div>
+
+    <form action="" method="post"
+    onsubmit="showDetailsSubmittedMessage(); return false;">
+        <h3>drop your message</h3>
+        <div class="flex">
+            <div class="box">
+                <P>name<span>*</span></P>
+                <input type="text" name="name" placeholder="enter your name" class="input" 
+                required maxlength="30" >
+            </div>
+
+            <div class="box">
+                <P>email<span>*</span></P>
+                <input type="email" name="email" placeholder="enter your email" class="input" 
+                required maxlength="50" >
+            </div>
+
+            <div class="box">
+                <P>number<span>*</span></P>
+                <input type="number" name="number" placeholder="enter your number" class="input" 
+                required min="0" max="9999999999" maxlength="20">
+            </div>
+
+            <div class="box">
+                <P>role <span>*</span></P>
+                <select name="role" required class="input" >
+                    <option value="" disabled selected>select your role</option>
+                    <option value="job seeker">job seeker</option>
+                    <option value="employer">employer</option>
+                    <option value="other">other</option>
+                </select>
+            </div>
+
+            <div class="box">
+                <P>educational qualifictions<span>*</span></P>
+                <input type="text" name="name" placeholder="enter your qualifictions" class="input" 
+                required min="0" max="9999999999" maxlength="50">
+            </div>
+
+            <div class="box">
+                <P>skills <span>*</span></P>
+                <input type="text" name="name" placeholder="enter your skills" class="input" 
+                required min="0" max="9999999999" maxlength="50">
+            </div>
+
+            <div class="box">
+                <P>language <span>*</span></P>
+                <input type="text" name="name" placeholder="enter your language" class="input" 
+                required min="0" max="9999999999" maxlength="50">
+            </div>
+
+            <div class="box">
+                <P>achievements <span>*</span></P>
+                <input type="text" name="name" placeholder="enter your achievements" class="input" 
+                required min="0" max="9999999999" maxlength="50">
+            </div>
+
+            <div class="box">
+                <P>certifications <span>*</span></P>
+                <input type="text" name="name" placeholder="enter your certifications" class="input" 
+                required min="0" max="9999999999" maxlength="50">
+            </div>
+
+             <div class="box">
+                <P>message<span>*</span></P>
+                <textarea name="message" class="input" placeholder="enter your message" 
+                required maxlength="1000" cols="30" rows="10"></textarea>
+                <input type="submit" value="send message" name="send" class="btn">
+                <input type="submit" type="file" value="upload CV" name="upload" class="btn">
+            </div>
+        </div>
+    </form>
+
+</section>
+
+
+
+
+
+<footer class="footer">
+
+    <section class="grid">
+
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="home.html"><i class="fas fa-angle-right"></i> home</a>
+            <a href="about.html"><i class="fas fa-angle-right"></i> about</a>
+            <a href="jobs.html"><i class="fas fa-angle-right"></i> all jobs</a>
+            <a href="contact.html"><i class="fas fa-angle-right"></i> contact us</a>
+            <a href="#"><i class="fas fa-angle-right"></i> filter search</a>
+        </div>
+
+        <div class="box">
+            <h3>extra links</h3>
+            <a href="#"><i class="fas fa-angle-right"></i> account</a>
+            <a href="login.html"><i class="fas fa-angle-right"></i> login</a>
+            <a href="register.html"><i class="fas fa-angle-right"></i> register</a>
+            <a href="#"><i class="fas fa-angle-right"></i> post job</a>
+            <a href="#"><i class="fas fa-angle-right"></i> dashboard</a>
+        </div>
+
+        <div class="box">
+            <h3>follow us</h3>
+            <a href="#"><i class="fab fa-facebook-f"></i> facebook</a>
+            <a href="#"><i class="fab fa-twitter"></i> twitter</a>
+            <a href="#"><i class="fab fa-instagram"></i> instagram</a>
+            <a href="#"><i class="fab fa-linkedin"></i> linkedin</a>
+            <a href="#"><i class="fab fa-youtube"></i> youtube</a>
+
+        </div>
+    </section>
+
+    <div class="credit">&copy; designed @2025 by <span>mr.nawaf </span> 
+    | all rights reserved !</div>
+
+
+</footer>
+
+
+
+
+
+<script src="js/script.js"></script>
+    
+</body>
+</html>
